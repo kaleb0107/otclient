@@ -175,8 +175,8 @@ jobs:
           curl -sL -o /tmp/assets.zip "https://github.com/dudantas/tibia-client/releases/download/15.25.0a00a0/tibia-client-15.25.0a00a0.zip"
           unzip -q /tmp/assets.zip -d /tmp/assets
           find /tmp/assets -maxdepth 3 -type d | head -20
-          cp -r /tmp/assets/data/things/1525 data/things/1525
-          cp -r /tmp/assets/data/sounds/1525 data/sounds/1525
+          cp -r /tmp/assets/assets data/things/1525
+          cp -r /tmp/assets/sounds data/sounds/1525
           du -sh data/things/1525 data/sounds/1525
 
       - name: Pack game assets into data.zip
