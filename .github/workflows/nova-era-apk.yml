@@ -1,0 +1,10 @@
+name: Nova Era APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-android-apk:
+    uses: ./.github/workflows/reusable-build-android-apk.yml
+    with:
+      fetch-assets: true
