@@ -9,7 +9,7 @@ Services = {
     --createAccount = "http://localhost/clientcreateaccount.php", --./client_entergame -- createAccount.lua
     --getCoinsUrl = "http://localhost/?subtopic=shop&step=terms", --./game_market
     clientAssets = {
-        enabled = true,
+        enabled = false,
         repository = "dudantas/tibia-client",
         installSounds = true,
         strictManifestSha256 = true,
@@ -89,16 +89,16 @@ if ENABLE_SERVERS then
         -- @field protocol Protocol identifier used by the server
         -- @field httpLogin Indicates if the server allows HTTP login
         --
-        ["ip.net"] = {
-            port = 7171,
-            protocol = 860,
+        ["vdglnt1mba.localto.net"] = {
+            port = 8870,
+            protocol = 1525,
             httpLogin = false
         }
     }
 end
 
-g_app.setName("OTClient - Redemption");
-g_app.setCompactName("otclient");
+g_app.setName("Nova Era");
+g_app.setCompactName("novaera");
 g_app.setOrganizationName("otcr");
 
 g_app.hasUpdater = function()
